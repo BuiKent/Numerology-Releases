@@ -4,12 +4,22 @@ Tính và diễn giải các con số thần số học từ họ tên và ngày
 
 Numerology numbers from a name and a birthday, in Vietnamese and English. Free, no ads.
 
-**[Tải cho Android / Download](https://github.com/BuiKent/Numerology-Releases/releases/latest/download/Numerology-arm64-v8a.apk)** · [Trang giới thiệu / Website](https://buikent.github.io/than-so-hoc/) · [Cách cài / How to install](https://buikent.github.io/cai-dat/)
+**[Tải cho Android / Download](https://github.com/BuiKent/Numerology-Releases/releases/latest/download/Numerology-arm64-v8a.apk)** · [Trang giới thiệu / Website](https://buikent.github.io/en/numerology/) · [Cách cài / How to install](https://buikent.github.io/cai-dat/)
 
 - Báo cáo theo họ tên và ngày sinh
 - So sánh hai người
+- Hỏi đáp về các con số, chạy trong máy
+- Chia sẻ kết quả bằng ảnh
 - Từ điển thuật ngữ
 - Để vui và suy ngẫm, không có cơ sở khoa học
+
+English:
+
+- A report from your name and date of birth
+- Compare two people
+- Ask what a number means; the answers come from the app itself, offline
+- Share the result as a picture
+- For fun and reflection, not science
 
 Máy 32 bit đời cũ: [Numerology-armeabi-v7a.apk](https://github.com/BuiKent/Numerology-Releases/releases/latest/download/Numerology-armeabi-v7a.apk). iPhone: dùng [bản web](https://buikent.github.io/than-so-hoc/) hoặc tệp `Numerology.ipa` nếu bạn quen AltStore, SideStore hay Sideloadly.
 
